@@ -1,0 +1,160 @@
+{
+  "note": "All trials simulated; no real robot was run.",
+  "n_trials": 2400,
+  "overall_success_rate": 0.5941666666666666,
+  "primary_comparison": {
+    "treatment": "vla_recovery",
+    "control": "baseline_imitation",
+    "n_treatment": 800,
+    "n_control": 800,
+    "rate_treatment": 0.73,
+    "rate_control": 0.5125,
+    "rate_treatment_ci95": [
+      0.6981899219632483,
+      0.7596117145780802
+    ],
+    "rate_control_ci95": [
+      0.47788567329307496,
+      0.5469948504319972
+    ],
+    "difference": 0.21750000000000003,
+    "difference_ci95": [
+      0.17117264428547646,
+      0.2638273557145236
+    ],
+    "z_statistic": 8.967672415665868,
+    "p_value": 3.028461930629964e-19,
+    "log10_p_value": -18.518777881277963,
+    "odds_ratio": 2.5718157181571817,
+    "relative_lift": 0.4243902439024391
+  },
+  "secondary_comparison": {
+    "treatment": "vla_zero_shot",
+    "control": "baseline_imitation",
+    "n_treatment": 800,
+    "n_control": 800,
+    "rate_treatment": 0.54,
+    "rate_control": 0.5125,
+    "rate_treatment_ci95": [
+      0.5053537540013138,
+      0.5742639219189174
+    ],
+    "rate_control_ci95": [
+      0.47788567329307496,
+      0.5469948504319972
+    ],
+    "difference": 0.02750000000000008,
+    "difference_ci95": [
+      -0.02141386804884677,
+      0.07641386804884692
+    ],
+    "z_statistic": 1.1015190784422355,
+    "p_value": 0.27067080573475777,
+    "log10_p_value": -0.5675585842444183,
+    "odds_ratio": 1.1166489925768825,
+    "relative_lift": 0.05365853658536601
+  },
+  "chi_square_policy_x_success": {
+    "chi2": 93.07463907312423,
+    "degrees_of_freedom": 2,
+    "p_value": 6.15317012390762e-21
+  },
+  "adjusted_logistic_regression": {
+    "policy_vla_recovery": {
+      "log_odds": 0.9909294638281815,
+      "odds_ratio": 2.6937370402874894,
+      "odds_ratio_ci95": [
+        2.1782809758619863,
+        3.3537200845432276
+      ]
+    },
+    "policy_vla_zero_shot": {
+      "log_odds": 0.11596849894500477,
+      "odds_ratio": 1.122960497135705,
+      "odds_ratio_ci95": [
+        0.9503705422425471,
+        1.3906088950212292
+      ]
+    },
+    "task_open_drawer": {
+      "log_odds": -0.5523489639013734,
+      "odds_ratio": 0.5755961665556475,
+      "odds_ratio_ci95": [
+        0.4519017070694603,
+        0.7326245984124061
+      ]
+    },
+    "task_pour_water": {
+      "log_odds": -1.0835395855134353,
+      "odds_ratio": 0.338395623073583,
+      "odds_ratio_ci95": [
+        0.258534213877494,
+        0.42137473183868185
+      ]
+    },
+    "task_stack_blocks": {
+      "log_odds": -0.8224667145131014,
+      "odds_ratio": 0.4393465741936744,
+      "odds_ratio_ci95": [
+        0.3409303748835573,
+        0.5623821686663731
+      ]
+    },
+    "condition_clutter": {
+      "log_odds": -0.45710812193675254,
+      "odds_ratio": 0.6331118830789961,
+      "odds_ratio_ci95": [
+        0.4948169361111131,
+        0.8278530827075846
+      ]
+    },
+    "condition_lighting_change": {
+      "log_odds": -0.5388942777500564,
+      "odds_ratio": 0.5833929664544204,
+      "odds_ratio_ci95": [
+        0.4531017090598363,
+        0.7364106545653193
+      ]
+    },
+    "condition_object_shift": {
+      "log_odds": -0.7068832184415634,
+      "odds_ratio": 0.4931789355081329,
+      "odds_ratio_ci95": [
+        0.3820803065035326,
+        0.6161965814242383
+      ]
+    }
+  },
+  "latency": {
+    "vla_recovery_vs_baseline": {
+      "treatment": "vla_recovery",
+      "control": "baseline_imitation",
+      "median_treatment_ms": 153.85000000000002,
+      "median_control_ms": 84.2,
+      "median_difference_ms": 69.65000000000002,
+      "mann_whitney_u": 638124.0,
+      "p_value": 9.89407371036484e-260
+    },
+    "vla_zero_shot_vs_baseline": {
+      "treatment": "vla_zero_shot",
+      "control": "baseline_imitation",
+      "median_treatment_ms": 139.05,
+      "median_control_ms": 84.2,
+      "median_difference_ms": 54.85000000000001,
+      "mann_whitney_u": 630532.0,
+      "p_value": 1.3912022030658452e-247
+    }
+  },
+  "success_rate_by_condition": {
+    "nominal": 0.6866666666666666,
+    "object_shift": 0.5316666666666666,
+    "clutter": 0.5883333333333334,
+    "lighting_change": 0.57
+  },
+  "success_rate_by_task": {
+    "pick_and_place": 0.7266666666666667,
+    "stack_blocks": 0.55,
+    "open_drawer": 0.6116666666666667,
+    "pour_water": 0.48833333333333334
+  }
+}
