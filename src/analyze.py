@@ -89,7 +89,7 @@ def adjusted_logistic_regression(
     """
     X, features = _design_matrix(df)
     y = df["success"].to_numpy()
-    model = LogisticRegression(max_iter=1000, alpha=0.0)  # unpenalised
+    model = LogisticRegression(max_iter=1000, C=1e6)  # unpenalised
     model.fit(X, y)
     coef = model.coef_[0]
 
@@ -101,7 +101,7 @@ def adjusted_logistic_regression(
         if len(np.unique(y[idx])) < 2:
             boot[i] = np.nan
             continue
-        m = LogisticRegression(max_iter=1000, alpha=0.0)  # unpenalised
+        m = LogisticRegression(max_iter=1000, C=1e6)  # unpenalised
         m.fit(X_values[idx], y[idx])
         boot[i] = m.coef_[0]
     lo = np.nanpercentile(boot, 2.5, axis=0)
